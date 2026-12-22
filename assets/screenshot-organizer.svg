@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Screenshot Organizer">
+  <rect width="256" height="256" rx="56" fill="#7C3AED"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M72 100V76a12 12 0 0 1 12-12h24M148 64h24a12 12 0 0 1 12 12v24M184 156v24a12 12 0 0 1-12 12h-24M108 192H84a12 12 0 0 1-12-12v-24"/>
+  </g>
+  <g fill="#FFFFFF"><rect x="100" y="104" width="56" height="12" rx="6"/><rect x="100" y="128" width="40" height="12" rx="6"/></g>
+</svg>

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ScreenshotOrganizer</AssemblyName>
+    <RootNamespace>ScreenshotOrganizer</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Screenshot Organizer</Product>
+    <Description>Finds your screenshots, shows them as thumbnails, and sorts them into year and month folders, renames them by date, or moves old ones to the Recycle Bin.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+  </ItemGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>
